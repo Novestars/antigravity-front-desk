@@ -1,0 +1,5 @@
+{
+  "name": "front-desk",
+  "displayName": "Front Desk (Fast Coordinator + High-Reasoning Swarm)",
+  "description": "Keep your main Antigravity chat fast and responsive on a low-effort model while automatically offloading heavy tasks to high-reasoning /swarm workers pinned to Gemini 4 Neon (High)."
+}
